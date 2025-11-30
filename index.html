@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil Interactivo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <div class="container nav-container">
+            <div class="logo">MiPerfil</div>
+            <button class="menu-toggle">☰</button>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#sobre-mi">Sobre Mí</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle">🌙</button>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="profile-section" id="inicio">
+            <div class="profile-container">
+                <div class="profile-card">
+                    <img src="https://via.placeholder.com/150" alt="Foto de perfil" class="profile-img">
+                    <h1 class="profile-name"h1>jose alfredo</h1> 
+                    <p class="profile-title">Desarrollador de frontend </p>
+                    <p class="profile-bio">Apasionado por crear experiencias web interactivas
+                         y atractivas. Especializado en HTML, CSS y JavaScript.</p>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link">in</a>
+                        <a href="#" class="social-link">gh</a>
+                        <a href="#" class="social-link">tw</a>
+                    </div>
+                    
+                    <button class="contact-btn" id="contactBtn">Contactar</button>
+                </div>
+                
+                <div class="profile-content">
+                    <div class="content-card" id="sobre-mi">
+                        <h2 class="card-title">Sobre Mí</h2>
+                        <p>Soy un desarrollador frontend con 3 años de experiencia creando interfaces de usuario atractivas y
+                             funcionales. Me encanta aprender nuevas tecnologías y enfrentar desafíos creativos.</p>
+                        <p>Cuando no estoy programando, disfruto de la fotografía, el senderismo y leer libros de ciencia ficción.</p>
+                    </div>
+                    
+                    <div class="content-card" id="habilidades">
+                        <h2 class="card-title">Habilidades</h2>
+                        <ul class="skills-list">
+                            <li class="skill-item">HTML5</li>
+                            <li class="skill-item">CSS3</li>
+                            <li class="skill-item">JavaScript</li>
+                            <li class="skill-item">React</li>
+                            <li class="skill-item">Responsive Design</li>
+                            <li class="skill-item">Git</li>
+                            <li class="skill-item">UI/UX</li>
+                            <li class="skill-item">Figma</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="content-card" id="proyectos">
+                        <h2 class="card-title">Proyectos Destacados</h2>
+                        <div class="projects-grid">
+                            <div class="project-card">
+                                <img src="https://via.placeholder.com/300x150" alt="Proyecto 1" class="project-img">
+                                <div class="project-info">
+                                    <h3 class="project-title">E-commerce Responsive</h3>
+                                    <p class="project-desc">Tienda online con diseño adaptable y carrito de compras.</p>
+                                </div>
+                            </div>
+                            <div class="project-card">
+                                <img src="https://via.placeholder.com/300x150" alt="Proyecto 2" class="project-img">
+                                <div class="project-info">
+                                    <h3 class="project-title">App de Tareas</h3>
+                                    <p class="project-desc">Aplicación para gestionar tareas con modo claro/oscuro.</p>
+                                </div>
+                            </div>
+                            <div class="project-card">
+                                <img src="https://via.placeholder.com/300x150" alt="Proyecto 3" class="project-img">
+                                <div class="project-info">
+                                    <h3 class="project-title">Dashboard Analytics</h3>
+                                    <p class="project-desc">Panel de control con gráficos interactivos y datos en tiempo real.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 MiPerfil. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
